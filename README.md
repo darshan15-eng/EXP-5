@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name :** | BALAJI P | **Reg. No :** | 26007368|
+| **Name :** | Darshan R | **Reg. No :** | 26001389|
 |---|---|---|---|
-| **Date :** |29/11/2026 | **Batch / Section :** | 19EE305 |
+| **Date :** |01/12/2026 | **Batch / Section :** | 26ODJ088 |
 
 ---
 
